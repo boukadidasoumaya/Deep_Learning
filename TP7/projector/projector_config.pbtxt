@@ -1,0 +1,60 @@
+embeddings {
+  tensor_name: "cifar_random:00000"
+  metadata_path: "00000/cifar_random/metadata.tsv"
+  sprite {
+    image_path: "00000/cifar_random/sprite.png"
+    single_image_dim: 32
+    single_image_dim: 32
+  }
+  tensor_path: "00000/cifar_random/tensors.tsv"
+}
+embeddings {
+  tensor_name: "cifar_simclr-e30:00000"
+  metadata_path: "00000/cifar_simclr-e30/metadata.tsv"
+  sprite {
+    image_path: "00000/cifar_simclr-e30/sprite.png"
+    single_image_dim: 32
+    single_image_dim: 32
+  }
+  tensor_path: "00000/cifar_simclr-e30/tensors.tsv"
+}
+embeddings {
+  tensor_name: "cifar_teacher-ep500:00000"
+  metadata_path: "00000/cifar_teacher-ep500/metadata.tsv"
+  sprite {
+    image_path: "00000/cifar_teacher-ep500/sprite.png"
+    single_image_dim: 32
+    single_image_dim: 32
+  }
+  tensor_path: "00000/cifar_teacher-ep500/tensors.tsv"
+}
+embeddings {
+  tensor_name: "cifar_sup-e30:00000"
+  metadata_path: "00000/cifar_sup-e30/metadata.tsv"
+  sprite {
+    image_path: "00000/cifar_sup-e30/sprite.png"
+    single_image_dim: 32
+    single_image_dim: 32
+  }
+  tensor_path: "00000/cifar_sup-e30/tensors.tsv"
+}
+embeddings {
+  tensor_name: "cub_triplet:00000"
+  metadata_path: "00000/cub_triplet/metadata.tsv"
+  sprite {
+    image_path: "00000/cub_triplet/sprite.png"
+    single_image_dim: 64
+    single_image_dim: 64
+  }
+  tensor_path: "00000/cub_triplet/tensors.tsv"
+}
+embeddings {
+  tensor_name: "cub_arcface:00000"
+  metadata_path: "00000/cub_arcface/metadata.tsv"
+  sprite {
+    image_path: "00000/cub_arcface/sprite.png"
+    single_image_dim: 64
+    single_image_dim: 64
+  }
+  tensor_path: "00000/cub_arcface/tensors.tsv"
+}
